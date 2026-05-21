@@ -18,7 +18,7 @@ function App() {
             <MobileHeader/>
             <Header/>
             <Routes>
-                <Route path='/' element={<Home/>}/>
+                <Route path='/veloq' element={<Home/>}/>
                 <Route path='/policies' element={<PoliciesPage/>}/>
                 <Route path='/contacts' element={<ContactsPage/>}/>
                 <Route path='/form' element={<ContactForm/>}/>
